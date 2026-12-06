@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://meeeeeeeeeeeeeeed-web.github.io/Mohamed-ait-bouziane-website-developer/sitemap.xml
